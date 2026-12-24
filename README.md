@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Archived (2023 learning project)**
+> Built with Next.js 13 (Pages Router), TypeScript, Prisma, SWR, and PlanetScale.
+> The deployment was taken down after PlanetScale retired its free tier
+
 # NextJS/React/TypeScript Reddit Clone
 This app is deployed to https://reddit-clone.duncansteenburgh.com/
 
